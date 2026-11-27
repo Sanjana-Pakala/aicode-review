@@ -3,7 +3,7 @@ The AI Code Reviewer is a web-based application that analyzes user-submitted cod
 
 ## 🌐 Live Demo
 
-aicode-review-umber.vercel.app
+https://aicode-review-umber.vercel.app
 
 ## ✨ Features
 
